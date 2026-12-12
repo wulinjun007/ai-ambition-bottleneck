@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Ambition is your Agent's Bottleneck</title>
+<style>
+:root {
+  --bg: #f5f5f7;
+  --text: #1d1d1f;
+  --text-secondary: #86868b;
+  --accent: #0071e3;
+  --card-bg: #ffffff;
+  --shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+nav {
+  position: sticky;
+  top: 0;
+  background: rgba(245,245,247,0.8);
+  backdrop-filter: saturate(180%) blur(20px);
+  z-index: 100;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+  padding: 16px 0;
+}
+nav .container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo { font-weight: 600; font-size: 18px; letter-spacing: -0.01em; }
+nav a { color: var(--text); text-decoration: none; font-size: 14px; margin-left: 24px; opacity: 0.8; transition: opacity 0.2s; }
+nav a:hover { opacity: 1; }
+.hero {
+  text-align: center;
+  padding: 120px 22px 80px;
+  max-width: 980px;
+  margin: 0 auto;
+}
+.hero h1 {
+  font-size: 56px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.07;
+  margin-bottom: 16px;
+}
+.hero .subtitle {
+  font-size: 24px;
+  color: var(--text-secondary);
+  font-weight: 400;
+  max-width: 680px;
+  margin: 0 auto 32px;
+}
+.hero .quote {
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: var(--accent);
+  margin: 48px 0;
+}
+section {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 80px 22px;
+}
+h2 {
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  margin-bottom: 24px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 40px;
+}
+.card {
+  background: var(--card-bg);
+  border-radius: 18px;
+  padding: 32px;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+}
+.card h3 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+.card p { color: var(--text-secondary); font-size: 17px; }
+.actions {
+  background: #000;
+  color: #fff;
+  border-radius: 18px;
+  padding: 48px;
+  margin-top: 40px;
+}
+.actions h2 { color: #fff; }
+.actions ol { margin-left: 24px; margin-top: 20px; }
+.actions li { margin-bottom: 12px; font-size: 18px; }
+.prompt-box {
+  background: #1d1d1f;
+  color: #f5f5f7;
+  border-radius: 12px;
+  padding: 24px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 14px;
+  white-space: pre-wrap;
+  margin-top: 16px;
+  line-height: 1.5;
+}
+footer {
+  text-align: center;
+  padding: 40px 22px 80px;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+footer a { color: var(--accent); text-decoration: none; }
+@media (max-width: 734px) {
+  .hero h1 { font-size: 40px; }
+  .hero .subtitle { font-size: 20px; }
+  h2 { font-size: 32px; }
+}
+</style>
+</head>
+<body>
+<nav>
+  <div class="container">
+    <div class="logo">Ambition Bottleneck</div>
+    <div>
+      <a href="#core">核心分点</a>
+      <a href="#actions">行动指南</a>
+      <a href="#prompts">提示词</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero">
+  <h1>Your Ambition is your<br>Agent's Bottleneck</h1>
+  <p class="subtitle">Addy Osmani 谈 AI 时代的生产力破局：真正限制 AI 发挥的，不是模型能力，而是人的野心太小、流程太旧。</p>
+  <p class="quote">你把 AI 当打字机，它就只能写周报；<br>你敢把它当超级智能，它才还你百倍杠杆。</p>
+</div>
+
+<section id="core">
+  <h2>核心分点</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>① 旧厂房思维</h3>
+      <p>换上电动机却保留蒸汽机的传动轴和多层楼，效率不会涨。很多人用 AI 只是把旧流程提速三倍，天花板依旧。</p>
+    </div>
+    <div class="card">
+      <h3>② 计划除以 30</h3>
+      <p>把三个月的任务压缩到三天，逼自己看清卡点。八成阻碍是评审会、排期这些为人类慢节奏留下的假规矩，可以砍掉。</p>
+    </div>
+    <div class="card">
+      <h3>③ 大限之日</h3>
+      <p>AI 造东西成本趋零，垃圾也会暴涨。每个新功能上线前写死截止日，达不到留存指标就默认砍掉。</p>
+    </div>
+    <div class="card">
+      <h3>④ 旋转门推演</h3>
+      <p>假设两个毫无包袱的年轻人用 AI 来抢你的客户，他们会做什么，你就现在动手做什么。</p>
+    </div>
+  </div>
+</section>
+
+<section id="actions">
+  <div class="actions">
+    <h2>未来行动指南</h2>
+    <ol>
+      <li>挑一个正在进行的三个月项目，强制把工期重排成三天，列出所有卡点再删掉假流程。</li>
+      <li>给 AI 派活时只写目标和验收标准，不写中间步骤，先当它无所不能。</li>
+      <li>本周用 AI 做出 10 个能跑的样品，自己先试用再找真实客户测，留数据最好的两个。</li>
+      <li>每月重跑一次旋转门推演，把 AI 干砸的大事记进不可能清单，三个月后重测边界。</li>
+    </ol>
+  </div>
+</section>
+
+<section id="prompts">
+  <h2>推演提示词</h2>
+  <h3 style="margin-top:32px; font-size:24px;">工期除以 30</h3>
+  <div class="prompt-box">假设今天我有一个项目，原本预计耗时 30 天完成。现在我要把这个计划除以 30，也就是要在 1 天内完成这个项目。请帮我列出以下内容：
+1、挑战与障碍：找出在这个极短时间内完成项目可能遇到的最大挑战和瓶颈。
+2、资源与依赖：列出为了实现这个目标，我需要哪些外部资源、支持或关键人员的配合。
+3、极端优化策略：提出一些打破常规、极度压缩时间的策略，比如并行处理、自动化、外包等。
+4、风险管理：评估如果失败会有什么后果，以及如何最小化这些风险。</div>
+
+  <h3 style="margin-top:48px; font-size:24px;">两个 AI 小团队颠覆自己</h3>
+  <div class="prompt-box">假设我是 CEO，有两个零成本的 AI 小团队可以随时调用。他们的任务是彻底颠覆现有的业务模式。请分别制定两套不同的颠覆方案，每套方案都必须包含以下要素：
+1、市场定位：他们将瞄准哪个细分市场。
+2、产品/服务创新：他们会推出什么前所未有的新产品或服务。
+3、商业模式：他们的盈利模式是什么，如何做到低成本甚至免费。
+4、执行步骤：具体的落地步骤和里程碑。
+5、预期影响：这对现有业务会造成什么样的冲击。</div>
+</section>
+
+<footer>
+  <p>基于 Addy Osmani 的文章 <a href="https://x.com/addyosmani/article/2128026328871952420" target="_blank">Your Ambition is your Agent's Bottleneck</a></p>
+  <p style="margin-top:8px;">Apple 风格呈现 · 部署于 GitHub Pages</p>
+</footer>
+</body>
+</html>
